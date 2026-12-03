@@ -34,5 +34,10 @@ build/
 
 
 .DS_Store
+
+# 本地敏感配置文件
+/config/application-local.properties
+
+# 环境变量文件
 .env
-application-local.properties
+.env.local

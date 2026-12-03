@@ -8,7 +8,6 @@ public class PaymentSmsConsumer {
 
     @RabbitListener(queues = "payment.sms.queue")
     public void receive(String message) {
-
         System.out.println("【短信服务】收到：" + message);
         System.out.println("【短信服务】发送支付成功通知");
     }
